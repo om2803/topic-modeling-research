@@ -1,0 +1,16 @@
+# datasets are downloaded separately
+*.csv
+*.zip
+*.parquet
+
+# python / jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
